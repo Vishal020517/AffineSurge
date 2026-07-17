@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Project local database and storage
+data/cardiotrack.db
+data/nosql_store.json
+data/temp_*
+
+# Environment credentials
+.env
+.env.local
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
